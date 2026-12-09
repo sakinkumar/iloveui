@@ -52,3 +52,7 @@ Edit `SKILL.md` or `index.html` and push to `main`. In about a minute the site i
 
 Designed and built by [Sakin Kumar](https://sakinkumar.com/), a product designer with 12 years across product, motion and graphic design.
 [LinkedIn](https://www.linkedin.com/in/sakinkumar/) · [YouTube](https://www.youtube.com/@iloveui) · [Dribbble](https://dribbble.com/sakinkumar) · [Behance](https://www.behance.net/sakinkumar)
+
+## Licence
+
+Free to use under the [MIT licence](LICENSE). Use it, change it, share it. Keep the copyright line.
