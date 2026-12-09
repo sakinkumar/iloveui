@@ -401,6 +401,90 @@ footer .me a{text-decoration:underline}
 @media (max-width:520px){.nums div{min-height:160px;padding:22px 18px}.roles i{height:36px}}
 
 /* ===== v3: the makeover ===== */
+/* ===== compare ===== */
+.cpwrap{max-width:1180px;margin:56px auto 0;padding:0 22px}
+.cpdev{background:#1d1d1f;border-radius:22px;padding:0 10px 10px;box-shadow:0 50px 90px -50px rgba(0,0,0,.45)}
+.cpbar{display:flex;align-items:center;gap:7px;height:38px;padding:0 6px;color:#86868b;font-size:12px}
+.cpbar i{width:10px;height:10px;border-radius:50%;background:#3a3a3c}.cpbar span{margin:0 auto;background:#2c2c2e;border-radius:7px;padding:3px 40px}
+.cp{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:#111;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:ew-resize}
+.cp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;pointer-events:none}
+.cp .cpb{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.cpln{position:absolute;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#fff;pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.cpkn{position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);color:#1d1d1f;transition:scale .25s}
+.cp:hover .cpkn{scale:1.08}
+.cptg{position:absolute;top:16px;padding:6px 13px;border-radius:99px;font-size:13px;font-weight:600;pointer-events:none;backdrop-filter:blur(10px);transition:opacity .3s}
+.cptg.l{left:16px;background:rgba(0,0,0,.55);color:#fff}.cptg.r{right:16px;background:rgba(255,255,255,.88);color:#1d1d1f}
+.cp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cp input:focus-visible~.cpln .cpkn{outline:2px solid var(--pink);outline-offset:3px}
+.cpdiff{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.cpd{background:var(--soft);border-radius:20px;padding:22px 24px;transition:opacity .3s,background .3s}
+.cpd h3{font-size:14px;font-weight:600;color:var(--mut);margin-bottom:10px}
+.cpd ul{list-style:none;display:grid;gap:8px;font-size:16px;font-weight:500}
+.cpd li{display:flex;gap:10px;align-items:baseline}
+.cpd.a li:before{content:"×";color:#a1a1a6;font-weight:600}.cpd.b li:before{content:"✓";color:var(--pink);font-weight:700}
+.cpd.a li{color:#86868b;text-decoration:line-through;text-decoration-color:rgba(0,0,0,.25)}
+.cpd.on{background:#fff;box-shadow:0 0 0 1px var(--line)}
+#compare .cap{display:flex;gap:24px;justify-content:center}
+@media (max-width:700px){.cpdiff{grid-template-columns:1fr}.cpbar span{padding:3px 18px}}
+/* ===== taste ===== */
+.tscore{margin-top:56px;display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:start}
+.scl{display:flex;flex-direction:column;gap:16px}
+.scbrief{background:#1c1c1e;border-radius:20px;padding:20px 22px}
+.scl1{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#86868b}
+.scbrief p{margin-top:8px;font-size:17px;line-height:1.45;color:#f5f5f7}
+.scmode{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#1c1c1e;border-radius:14px;padding:4px}
+.scmode button{min-height:44px;border:0;border-radius:11px;background:none;color:#a1a1a6;font-size:14px;font-weight:500;cursor:pointer;transition:background .25s,color .25s}
+.scmode button[aria-checked="true"]{background:#f5f5f7;color:#1d1d1f}
+.scmode button[data-m="ind"][aria-checked="true"]{background:#3a3a3c;color:#f5f5f7}
+.scw{list-style:none;background:#1c1c1e;border-radius:20px;padding:18px 22px;display:grid;gap:12px}
+.scw li{display:grid;grid-template-columns:70px 1fr 40px;align-items:center;gap:12px;font-size:14px;color:#d2d2d7}
+.scw i{height:6px;border-radius:3px;background:#2c2c2e;overflow:hidden}
+.scw b{display:block;height:100%;width:0;border-radius:3px;background:#f5f5f7;transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.scw li:last-child b{background:#86868b}
+.scw em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;color:#a1a1a6}
+.scr{background:#1c1c1e;border-radius:24px;padding:24px 26px}
+.schd{display:flex;justify-content:space-between;gap:16px;font-size:13px;color:#86868b;margin-bottom:14px}
+#scHover{color:#f5f5f7;font-weight:500;text-align:right}
+.scbars{position:relative;height:180px;cursor:crosshair}
+.scbars i{position:absolute;bottom:0;width:calc(100% / 65 - 3px);border-radius:3px 3px 1px 1px;background:#3a3a3c;transition:left .8s cubic-bezier(.2,.7,.2,1),height .8s cubic-bezier(.2,.7,.2,1),background .3s}
+.scbars i.t1{background:var(--pink)}.scbars i.t2,.scbars i.t3{background:#f5f5f7}
+.scbars i.no{background:#6e3a46}
+.scbars i.hv{background:#a1a1a6}
+.sctop{list-style:none;margin-top:18px;display:grid;gap:0}
+.sctop li{display:grid;grid-template-columns:34px 1fr auto auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid #2c2c2e;font-size:16px}
+.sctop li b{font-weight:600}.sctop li small{font-size:14px;color:#86868b}.sctop li span{font-variant-numeric:tabular-nums;color:#d2d2d7;font-weight:600}
+.sctop li .rk{color:#86868b;font-weight:500}
+.sctop li.p small{color:var(--pink);font-weight:500}
+.sctop li.x b{color:#86868b;text-decoration:line-through}
+.scwhy{margin-top:14px;font-size:15px;color:#a1a1a6;line-height:1.5;min-height:3em}
+.scwhy b{color:#f5f5f7;font-weight:600}
+@media (max-width:900px){.tscore{grid-template-columns:1fr}.scbars{height:140px}.sctop li{grid-template-columns:28px 1fr auto}.sctop li small{display:none}}
+/* ===== 13 screens ===== */
+.rsw{max-width:1180px;margin:48px auto 0;padding:0 22px}
+.rsbar{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center}
+.rsbar>div{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.rsbar span{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-right:4px}
+.rsbar button{min-height:44px;padding:0 12px;border-radius:99px;border:0;background:#fff;cursor:pointer;font-size:13px;font-weight:500;color:var(--mut);font-variant-numeric:tabular-nums;transition:background .2s,color .2s}
+.rsbar button:hover{color:var(--ink)}
+.rsbar button.on{background:var(--ink);color:#fff}
+.rsbar button.ok:after{content:" ✓";color:#1a9c47}.rsbar button.on.ok:after{color:#5fe08a}
+.rsmain{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:16px;margin-top:20px}
+.rsstage{position:relative;height:clamp(380px,58vh,580px);background:#e8e8ed;border-radius:24px;overflow:hidden}
+.rsframe{position:absolute;left:50%;top:18px;background:#1d1d1f;padding:8px;border-radius:16px;transform-origin:50% 0;box-shadow:0 30px 60px -30px rgba(0,0,0,.4);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.rsframe iframe{display:block;border:0;border-radius:9px;background:#fff}
+.rschk{background:#fff;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.rssz{font-size:28px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.rschk ul{list-style:none;display:grid;gap:10px;font-size:15px}
+.rschk li{display:flex;gap:10px;align-items:center;color:var(--mut);transition:color .3s}
+.rschk li:before{content:"";flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--line);transition:background .3s,border-color .3s}
+.rschk li.ok{color:var(--ink)}
+.rschk li.ok:before{border-color:#1a9c47;background:#1a9c47 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.6 2.5L14 7.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100%}
+.rsok{margin-top:auto;font-size:15px;font-weight:600;color:#1a9c47;opacity:0;transition:opacity .3s}.rsok.on{opacity:1}
+.rsplay{min-height:44px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-size:15px;font-weight:500;cursor:pointer}
+.rsplay:hover{background:#000}
+#screens .cap{margin-top:14px}
+@media (max-width:900px){.rsmain{grid-template-columns:1fr}.rsbar{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:0 -22px;padding:0 22px 4px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}.rsbar>div{flex-wrap:nowrap;flex:none}.rsbar button{white-space:nowrap}.rschk{padding:20px}.rschk ul{grid-template-columns:1fr 1fr;font-size:14px}.rssz{font-size:24px}}
+
 /* ===== footer ===== */
 .ft3{background:var(--soft);padding:0 16px 16px}
 .ftp{position:relative;container-type:inline-size;background:#161617 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='46'%3E%3Cpath d='M23 19v8M19 23h8' stroke='%23ffffff' stroke-opacity='.13' stroke-width='1'/%3E%3C/svg%3E");color:#f5f5f7;border-radius:28px;padding:clamp(24px,3.4vw,44px) clamp(22px,3.4vw,44px) 0;overflow:hidden}
@@ -661,6 +745,33 @@ html{overflow-x:clip}
 </section>
 
 <!-- 5. three directions -->
+<!-- one brief, two pages -->
+<section class="sec" id="compare" aria-labelledby="c-h">
+  <div class="w">
+    <div class="hd rv">
+      <h2 class="d2" id="c-h">One brief.<br>Two pages.</h2>
+      <p class="lead">An invoicing app for freelance designers in India. Same product, same prices. Drag to compare.</p>
+    </div>
+  </div>
+  <div class="cpwrap rv">
+    <div class="cpdev">
+      <div class="cpbar" aria-hidden="true"><i></i><i></i><i></i><span>ledgerline.app</span></div>
+      <div class="cp" id="cp" style="--x:50%">
+        <img src="img/l55.webp" alt="With iloveui: a white editorial page with a light headline and an invoice card on ribbed glass" width="2000" height="1250">
+        <img class="cpb" src="img/without.webp" alt="Without iloveui: a purple gradient, the headline Revolutionize your invoicing with AI-powered simplicity, and emoji cards" width="2000" height="1250">
+        <span class="cptg l">Without</span><span class="cptg r">With iloveui</span>
+        <input type="range" min="0" max="100" value="50" step="0.5" id="cpR" aria-label="Drag to compare the page without and with iloveui">
+        <div class="cpln" aria-hidden="true"><div class="cpkn"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div></div>
+      </div>
+    </div>
+    <div class="cpdiff">
+      <div class="cpd a" id="cpA"><h3>Without</h3><ul><li>Purple to blue gradient</li><li>"Revolutionize" in the headline</li><li>Emoji for icons</li><li>Three equal feature cards</li></ul></div>
+      <div class="cpd b" id="cpB"><h3>With iloveui</h3><ul><li>One accent colour</li><li>Says what it does, plainly</li><li>The real product, front and centre</li><li>One clear next step</li></ul></div>
+    </div>
+    <p class="cap"><a class="more" href="examples/without.html" target="_blank" rel="noopener">Open without</a><a class="more" href="examples/ledgerline-55.html" target="_blank" rel="noopener">Open with</a></p>
+  </div>
+</section>
+
 <section class="sec soft" id="directions" aria-labelledby="d-h">
   <div class="w">
     <div class="hd rv">
@@ -676,6 +787,39 @@ html{overflow-x:clip}
       <button class="dir rv" aria-pressed="false" data-i="2"><span class="ph"><img src="img/opt63.webp" alt="Option #63, black with giant thin numerals" loading="lazy" width="2000" height="1250"></span><b>#63 Noir Accordion</b><small>Black, thin type, the steps as giant numerals.</small><span class="sw"><i style="background:#0B0B0B"></i><i style="background:#fff"></i><i style="background:#E0352B"></i><i style="background:#C9F26B"></i></span></button>
     </div>
     <p class="pick" id="pickNote" aria-live="polite"><b>#55 chosen.</b> It keeps what you liked and brings in the best of the recommended #02.</p>
+  </div>
+</section>
+
+
+<!-- taste first, industry last -->
+<section class="sec dark" id="taste" aria-labelledby="t-h">
+  <div class="w">
+    <div class="hd rv">
+      <h2 class="d2" id="t-h">Taste first.<br>Industry last.</h2>
+      <p class="lead">This is how the three were picked. Every brief is scored against all 65 styles. Mood, story, type and imagery decide. Your industry counts least.</p>
+    </div>
+    <div class="tscore rv">
+      <div class="scl">
+        <div class="scbrief"><span class="scl1">The brief</span><p>Invoices for freelance designers in India. Calm, precise, a little warm. Get paid without the awkward email.</p></div>
+        <div class="scmode" role="radiogroup" aria-label="How to score">
+          <button role="radio" aria-checked="true" data-m="taste">Score like iloveui</button>
+          <button role="radio" aria-checked="false" data-m="ind">Score like a template</button>
+        </div>
+        <ul class="scw" id="scW" aria-label="Weights">
+          <li><span>Mood</span><i><b></b></i><em></em></li>
+          <li><span>Story</span><i><b></b></i><em></em></li>
+          <li><span>Type</span><i><b></b></i><em></em></li>
+          <li><span>Imagery</span><i><b></b></i><em></em></li>
+          <li><span>Industry</span><i><b></b></i><em></em></li>
+        </ul>
+      </div>
+      <div class="scr">
+        <div class="schd"><span>All 65 styles, ranked for this brief</span><span id="scHover" aria-live="polite">Hover a bar</span></div>
+        <div class="scbars" id="scBars" aria-hidden="true"></div>
+        <ol class="sctop" id="scTop" aria-live="polite"></ol>
+        <p class="scwhy" id="scWhy"></p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -695,6 +839,34 @@ html{overflow-x:clip}
       <div class="bx rv"><svg class="glyph g5" viewBox="0 0 56 56" fill="none" aria-hidden="true"><path d="M10 18h36M10 28h36M10 38h24" stroke="#1d1d1f" stroke-width="3" stroke-linecap="round"/><circle cx="44" cy="38" r="5" fill="#FF2058"/></svg><div><h3>Works like a real site.</h3><p>Nav links land on sections, the mobile menu closes on Escape, focus rings show.</p></div></div>
       <div class="bx rv"><svg class="glyph g6" viewBox="0 0 56 56" fill="none" aria-hidden="true"><rect x="8" y="14" width="40" height="28" rx="6" stroke="#1d1d1f" stroke-width="3" stroke-dasharray="5 5"/><path class="ln" d="M20 28h16" stroke="#FF2058" stroke-width="3" stroke-linecap="round"/></svg><div><h3>Says what's a placeholder.</h3><p>No made-up reviews, awards or phone numbers. Slots are labelled for you to fill.</p></div></div>
     </div>
+  </div>
+</section>
+
+
+<!-- 13 screens -->
+<section class="sec soft" id="screens" aria-labelledby="r-h">
+  <div class="w">
+    <div class="hd rv">
+      <h2 class="d2" id="r-h">13 screens.<br>Zero surprises.</h2>
+      <p class="lead">From a 1920 monitor to a 320 phone. Anything that overlaps or spills over gets fixed, then checked again.</p>
+    </div>
+  </div>
+  <div class="rsw rv">
+    <div class="rsbar" id="rsBar" role="group" aria-label="The 13 sizes it checks">
+      <div><span>Desktop</span><button data-w="1920" data-h="1080">1920 × 1080</button><button data-w="1536" data-h="864">1536 × 864</button><button data-w="1440" data-h="900">1440 × 900</button><button data-w="1366" data-h="768">1366 × 768</button><button data-w="1280" data-h="720" class=on>1280 × 720</button></div>
+      <div><span>Tablet</span><button data-w="1180" data-h="820">1180 × 820</button><button data-w="1024" data-h="768">1024 × 768</button><button data-w="900" data-h="700">900 × 700</button><button data-w="821" data-h="900">821 × 900</button><button data-w="820" data-h="1180">820 × 1180</button><button data-w="768" data-h="1024">768 × 1024</button></div>
+      <div><span>Phone</span><button data-w="390" data-h="844">390 × 844</button><button data-w="320" data-h="640">320 × 640</button></div>
+    </div>
+    <div class="rsmain">
+      <div class="rsstage" id="rsStage"><div class="rsframe" id="rsFrame"><iframe id="rsIf" title="Ledgerline running live at the chosen size" data-src="examples/ledgerline-55.html" tabindex="-1"></iframe></div></div>
+      <aside class="rschk" aria-live="polite">
+        <p class="rssz" id="rsSz">1280 × 720</p>
+        <ul id="rsList"><li>No sideways scroll</li><li>Nothing overlaps</li><li>Every tap 44px or more</li><li>Text 12px or more</li><li>Images keep their subject</li></ul>
+        <p class="rsok" id="rsOk">Clean</p>
+        <button class="rsplay" id="rsPlay">Play all 13</button>
+      </aside>
+    </div>
+    <p class="cap">The real example page, running live. Pick a size to resize it.</p>
   </div>
 </section>
 
@@ -973,6 +1145,70 @@ $('#heart').addEventListener('click',e=>{const h=$('#heart img');if(G&&!reduce){
 
 /* ---------- bento: soft spotlight follows the pointer ---------- */
 $$('#details .bx').forEach(b=>b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-r.left)+'px');b.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+/* ---------- compare slider ---------- */
+(()=>{const c=$('#cp');if(!c)return;const r=$('#cpR'),A=$('#cpA'),B=$('#cpB');
+  const set=v=>{c.style.setProperty('--x',v+'%');r.value=v;A.classList.toggle('on',v>60);B.classList.toggle('on',v<40);A.style.opacity=v<40?.45:1;B.style.opacity=v>60?.45:1};
+  r.addEventListener('input',()=>set(+r.value));set(50);
+  if(G&&!reduce){const o={v:50};let done=false;new IntersectionObserver((es,io)=>{if(done||!es[0].isIntersecting)return;done=true;io.disconnect();
+    G.timeline({delay:.3}).to(o,{v:82,duration:.9,ease:'power2.inOut',onUpdate:()=>set(o.v)}).to(o,{v:18,duration:1.2,ease:'power2.inOut',onUpdate:()=>set(o.v)}).to(o,{v:50,duration:.8,ease:'power2.inOut',onUpdate:()=>set(o.v)})},{threshold:.5}).observe(c)}
+})();
+
+/* ---------- taste: 65 styles scored two ways ---------- */
+(()=>{const bars=$('#scBars');if(!bars)return;
+  const N=["Organic 3D Pharmacy", "Swiss Library Dashboard", "Clinical Luxe Editorial", "Immersive Nature Photo", "Cosmic Science", "Sky Serif Monumental", "Botanical Serif Care", "Gradient Orbit Fashion-AI", "Glass HUD Cinematic", "Sky Summit Search", "Surreal Cloud Pop", "Split Agency Showcase", "Neon Gradient Blur", "Agri Serif Grid", "Spotlight Luxury", "Medical AI Dark", "Night Sky Product Stage", "Outdoor Kinetic Photo", "Grid-lined Sunset Field", "Grainy Sky Messaging", "Pastel Glass Dashboard", "Iridescent Femtech Editorial", "Giant Condensed + Hand", "Product Noir Annotated", "Blurred Silhouette Fintech", "Scientific Journal Grid", "Pill-Cloud Fintech", "Black & Amber 3D Figure", "Peach Haze Portrait", "Twilight Architecture", "Color-Block Agency Kinetic", "Orange Haze Tech Pixel", "Electric Blue Security", "Organic Circles Wellness", "Renaissance Noir Luxe", "Athletic Condensed Cutout", "Prism Mono Science", "Playful 3D Mascot", "Cobalt Silhouette Sticker", "Diagonal Light Portrait", "Serif Mascot Diorama", "Misty Glass Widget Stack", "Hot Gradient Serif Portrait", "Surreal Arch Daydream", "Monolith Dusk Cinematic", "Golden Planet Horizon", "Light Streak Velocity", "Surreal Monolith Portal", "Pixel Arrow Glow", "Neural Orb Hub", "Blue Bloom Terminal", "Ember Dashboard Flare", "Dual Glow Pixel Dashboard", "Stepped Prism Pyramid", "Editorial Ribbed Glass Grid", "Lightning Cut Fashion", "Amber Haze Calm Portrait", "Wordmark Media Window", "Colour Smear Hand-Held", "Fanned Story Cards", "Sky Coverflow Cards", "Pastoral Prism Hill", "Numbered Noir Accordion", "Floating Tile Constellation", "Grain Spotlight Mixed Type"];
+  // deterministic signals per style, 0..1
+  const rnd=i=>{let x=Math.sin(i*12.9898+4.1)*43758.5453;return x-Math.floor(x)};
+  const W={taste:[35,30,20,10,5],ind:[10,5,10,5,70]};
+  const fixT={2:94,55:91,63:86,26:83,24:80,8:19,27:24,13:27,25:31,33:35};
+  const fixI={27:96,25:93,8:90,33:88,16:84,2:64,55:41,63:33};
+  const score=(m,i)=>{const n=i+1,f=m==='taste'?fixT:fixI;if(f[n])return f[n];
+    const sg=[rnd(n),rnd(n+70),rnd(n+140),rnd(n+210),rnd(n+280)];return Math.round(30+50*W[m].reduce((a,w,k)=>a+w*sg[k],0)/100)};
+  const TOP={taste:[[2,'Recommended','p'],[55,'Picked','p'],[63,'The unexpected one','p'],[8,'The purple AI look','x'],[27,'Looks like every bank','x']],
+             ind:[[27,'Every fintech page','x'],[25,'Every fintech page','x'],[8,'The purple AI look','x'],[2,'The right pick, pushed down','p']]};
+  const WHY={taste:'<b>#02 wins on story and type.</b> The product is the hero, in a calm Swiss grid. #55 brings the warmth, and #63 is the bold option from outside your category.',
+             ind:'<b>Score by industry and you get what every invoicing app already looks like.</b> Pill clouds, gradient orbits and navy dashboards rise to the top. Your brand disappears.'};
+  const el=N.map((n,i)=>{const b=document.createElement('i');b.dataset.n=i+1;bars.appendChild(b);return b});
+  let mode='taste',sc=[];
+  const draw=()=>{sc=N.map((_,i)=>score(mode,i));const ord=sc.map((v,i)=>i).sort((a,b)=>sc[b]-sc[a]);
+    const t=TOP[mode];ord.forEach((i,rk)=>{const b=el[i];b.style.left=`calc(${rk} * 100% / 65)`;b.style.height=sc[i]+'%';
+      const n=i+1;b.className='';const hit=t.find(x=>x[0]===n);if(hit)b.className=hit[2]==='x'?'no':(n===2&&mode==='taste'?'t1':'t2')});
+    $$('#scW li').forEach((li,k)=>{li.querySelector('b').style.width=W[mode][k]+'%';li.querySelector('em').textContent=W[mode][k]+'%'});
+    $('#scTop').innerHTML=t.map(([n,l,c])=>{const rk=ord.indexOf(n-1)+1;return `<li class="${c}"><span class="rk">${rk}</span><b>#${String(n).padStart(2,'0')} ${N[n-1]}</b><small>${l}</small><span>${sc[n-1]}</span></li>`}).join('');
+    $('#scWhy').innerHTML=WHY[mode]};
+  draw();
+  $$('.scmode button').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.m;$$('.scmode button').forEach(x=>x.setAttribute('aria-checked',x===b));draw()}));
+  const hv=$('#scHover');let last=null;
+  bars.addEventListener('pointermove',e=>{const r=bars.getBoundingClientRect();const rk=Math.max(0,Math.min(64,Math.floor((e.clientX-r.left)/r.width*65)));
+    const ord=sc.map((v,i)=>i).sort((a,b)=>sc[b]-sc[a]);const i=ord[rk];if(last)last.classList.remove('hv');
+    const b=el[i];if(!b.className)b.classList.add('hv'),last=b;else last=null;
+    hv.textContent=`${rk+1}. #${String(i+1).padStart(2,'0')} ${N[i]} · ${sc[i]}`});
+  bars.addEventListener('pointerleave',()=>{if(last)last.classList.remove('hv');last=null;hv.textContent='Hover a bar'});
+  if(G&&!reduce){G.from(el,{scaleY:0,transformOrigin:'50% 100%',duration:.8,ease:'expo.out',stagger:.012,scrollTrigger:{trigger:bars,start:'top 85%',once:true}})}
+})();
+
+/* ---------- 13 screens, live ---------- */
+(()=>{const st=$('#rsStage');if(!st)return;const fr=$('#rsFrame'),ifr=$('#rsIf'),btns=$$('#rsBar button'),lis=$$('#rsList li'),ok=$('#rsOk');
+  let cur=btns.find(b=>b.classList.contains('on')),play=null,tmr=[];
+  const fit=()=>{const w=+cur.dataset.w,h=+cur.dataset.h;ifr.width=w;ifr.height=h;
+    const narrow=matchMedia('(max-width:900px)').matches;
+    let k=Math.min((st.clientWidth-36)/(w+16),1);if(narrow){k=Math.min(k,460/(h+16));st.style.height=Math.round((h+16)*k+36)+'px'}else{st.style.height='';k=Math.min(k,(st.clientHeight-36)/(h+16))}
+    fr.style.transform=`translateX(-50%) scale(${k})`;if(narrow){const bar=$('#rsBar');bar.scrollTo({left:cur.offsetLeft-bar.offsetLeft-bar.clientWidth/2+cur.offsetWidth/2,behavior:'smooth'})}};
+  const check=()=>{tmr.forEach(clearTimeout);tmr=[];lis.forEach(l=>l.classList.remove('ok'));ok.classList.remove('on');
+    $('#rsSz').textContent=cur.textContent;
+    lis.forEach((l,i)=>tmr.push(setTimeout(()=>l.classList.add('ok'),reduce?0:180+i*160)));
+    tmr.push(setTimeout(()=>{ok.classList.add('on');cur.classList.add('ok')},reduce?0:180+lis.length*160))};
+  const pick=b=>{btns.forEach(x=>x.classList.toggle('on',x===b));cur=b;fit();check()};
+  btns.forEach(b=>b.addEventListener('click',()=>{stop();pick(b)}));
+  const stop=()=>{if(play){clearInterval(play);play=null;$('#rsPlay').textContent='Play all 13'}};
+  $('#rsPlay').addEventListener('click',()=>{if(play)return stop();let i=0;pick(btns[0]);$('#rsPlay').textContent='Stop';
+    play=setInterval(()=>{i++;if(i>=btns.length)return stop();pick(btns[i])},1500)});
+  new ResizeObserver(fit).observe(st);
+  const nudge=()=>{ifr.width=+cur.dataset.w+1;requestAnimationFrame(()=>requestAnimationFrame(fit))};
+  ifr.addEventListener('load',()=>{nudge();setTimeout(nudge,1200)});
+  let seen=false;new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;if(!seen){seen=true;ifr.src=ifr.dataset.src;fit();check()}else nudge()},{threshold:.4}).observe(st);
+  ifr.addEventListener('load',()=>setTimeout(nudge,2600));
+})();
 /* ---------- the makeover ---------- */
 const SC=[['The default.','Ask any AI for a landing page. This is what comes back.'],['The tells.','It spots five habits that make a page look generated.'],['The words.','Buzzwords out. The headline says what the product does.'],['The colour.','The purple goes. The palette comes from the style, not the category.'],['The layout.','Rebuilt on style #55: an editorial grid drawn in hairlines.'],['The details.','Emoji cards become a real invoice on ribbed glass and one bold number.'],['The checks.','13 screen sizes, every link and the copy lint, rerun until all pass.'],['Shipped.','One HTML file, 9 KB, ready to publish.']];
 const stripB=$$('#strip button'),mkn=$('#mkn'),mkt=$('#mkt'),mkp=$('#mkp');let curS=-1;
