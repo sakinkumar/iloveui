@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Monsoon Field Notes · example #26</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{min-height:100vh;overflow:hidden;font-family:"Inter Tight",sans-serif;color:#fff;background:linear-gradient(135deg,#7C8295,#9A98B5)}
+.grid{position:fixed;inset:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:96px 1fr 1fr 1fr}
+.grid div{border-right:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22);position:relative}
+.grid div:after{content:"+";position:absolute;right:-6px;bottom:-12px;font-size:16px;color:rgba(255,255,255,.7);font-weight:300}
+.ghost{position:fixed;left:50%;top:56%;transform:translate(-50%,-50%);font-size:24vw;font-weight:500;letter-spacing:-.06em;color:rgba(255,255,255,.14);white-space:nowrap;line-height:1}
+nav{position:relative;height:96px;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;padding:0 24px;font-size:14px}
+nav .lg{font-weight:600;font-size:17px}nav .lk{grid-column:2/4;display:flex;gap:30px;opacity:.85}nav .pb{justify-self:end;background:#fff;color:#2a2d3a;padding:12px 18px;font-weight:600}
+.cell{position:absolute;width:calc(25vw - 48px);left:24px;font-size:14px;line-height:1.4}
+.journal{top:130px}.journal .cv{height:140px;background:#F07AA8;display:flex;align-items:flex-end;padding:12px;font-weight:600;color:#2a2d3a;font-size:20px;letter-spacing:-.02em;margin-bottom:10px}
+.chart{top:calc(96px + (100vh - 96px)/3 + 30px)}.chart svg{width:100%;height:110px;display:block;margin-bottom:8px}.chart u{text-underline-offset:3px}
+.c{position:absolute;left:25vw;width:50vw;top:calc(96px + (100vh - 96px)/3 - 20px);text-align:center}
+.c h1{font-size:clamp(40px,min(5.4vw,9vh),82px);font-weight:500;letter-spacing:-.05em;line-height:.95}
+.c p{font-family:"JetBrains Mono";font-size:13px;margin:22px 0;opacity:.85}
+.c a{display:inline-block;background:#FFC56B;color:#2a2d3a;font-weight:600;padding:16px 26px}
+.rt{position:absolute;right:24px;width:calc(25vw - 48px);top:130px;font-size:14px;line-height:1.45}
+.rt .st{font-size:64px;font-weight:500;letter-spacing:-.05em;margin-top:calc((100vh - 96px)/3)}
+.av{display:flex;margin:14px 0}.av i{width:34px;height:34px;border-radius:50%;border:2px solid #9A98B5;background:#c9cbe0}.av i+i{margin-left:-10px;background:#F07AA8}
+</style></head><body>
+<div class="grid" aria-hidden="true"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+<div class="ghost" aria-hidden="true">monsoon</div>
+<nav><span class="lg">Field Notes</span><div class="lk"><span>Issues</span><span>Classroom kits</span><span>About</span></div><span class="pb">Subscribe free</span></nav>
+<div class="cell journal"><div class="cv">Issue 14<br>Why Kerala gets rain first</div>A 10-minute read with one experiment you can run in class.</div>
+<div class="cell chart"><svg viewBox="0 0 200 110" aria-label="Bar chart of June rainfall by week"><g fill="#fff"><rect x="4" y="70" width="20" height="40"/><rect x="32" y="52" width="20" height="58"/><rect x="60" y="30" width="20" height="80"/><rect x="88" y="12" width="20" height="98" fill="#FFC56B"/><rect x="116" y="40" width="20" height="70"/><rect x="144" y="58" width="20" height="52"/><rect x="172" y="64" width="20" height="46"/></g></svg>June rainfall, week by week. <u>Get the dataset</u></div>
+<div class="c"><h1>The monsoon,<br>explained for<br>Class 8.</h1><p>NEW ISSUE EVERY FIRST MONDAY · JUNE TO SEPTEMBER</p><a href="#">Send me the next issue</a></div>
+<div class="rt">Written by a climate scientist and a science teacher, checked by both.<div class="av"><i></i><i></i></div><div class="st">1 page</div>per issue, ready to print.</div>
+</body></html>

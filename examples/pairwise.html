@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pairwise · example #64</title>
+<!-- iloveui example · style #64 Floating Tile Constellation -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}a{color:inherit;text-decoration:none}body{overflow-x:hidden;-webkit-font-smoothing:antialiased}.btn,nav a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+
+body{background:#F2F2F2;color:#0A0A0A;font-family:"Inter Tight",sans-serif}
+.hero{position:relative;min-height:100vh;overflow:hidden;background-image:radial-gradient(#CFCFCF 1px,transparent 1px);background-size:22px 22px;display:flex;flex-direction:column}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 4vw;font-size:14px}.logo{font-weight:700;font-size:18px;letter-spacing:-.02em}
+.dk{background:#0A0A0A;color:#fff;border-radius:99px;padding:0 20px;font-weight:500}
+.hd{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 5vw 8vh}
+h1{font-weight:700;font-size:clamp(40px,5vw,76px);line-height:1;letter-spacing:-.045em}
+.sub{margin-top:18px;max-width:40ch;color:#6B6B6B;font-size:18px;line-height:1.5}.hd .dk{margin-top:28px;padding:0 26px}
+.t{position:absolute;display:grid;place-items:center;border-radius:28%;box-shadow:0 30px 50px -20px rgba(0,0,0,.35),inset 0 -6px 0 rgba(0,0,0,.08);will-change:transform}
+.t span{line-height:1}
+.t1{left:8%;top:18%;width:150px;height:150px;background:#DDF53A;transform:rotate(-8deg)}.t1 span{font:italic 400 92px "Instrument Serif",serif}
+.t2{right:9%;top:14%;width:120px;height:120px;background:#0A0A0A;color:#fff;transform:rotate(7deg)}.t2 span{font:700 64px "Inter Tight"}
+.t3{left:14%;bottom:12%;width:110px;height:110px;background:#8E6BFF;color:#fff;transform:rotate(6deg)}.t3 span{font:400 60px "JetBrains Mono",monospace}
+.t4{right:13%;bottom:14%;width:160px;height:160px;background:#FF5A36;color:#fff;transform:rotate(-5deg)}.t4 span{font:italic 400 110px "Instrument Serif",serif}
+.t5{left:30%;top:9%;width:72px;height:72px;background:#fff;transform:rotate(12deg)}.t5 span{font:300 38px Manrope}
+.t6{right:30%;bottom:6%;width:84px;height:84px;background:#fff;transform:rotate(-10deg)}.t6 span{font:800 40px "Inter Tight"}
+@media (max-width:760px){.t{transform:scale(.55)!important}.t5,.t6{display:none}.t1{left:-4%;top:10%}.t2{right:-2%;top:8%}.t3{left:0;bottom:4%}.t4{right:-4%;bottom:2%}}</style></head><body>
+<section class="hero"><nav><span class="logo">pairwise</span><a class="dk" href="#">Try a pair</a></nav>
+<div aria-hidden="true"><div class="t t1" data-d="18"><span>Aa</span></div><div class="t t2" data-d="12"><span>Rg</span></div><div class="t t3" data-d="8"><span>{}</span></div><div class="t t4" data-d="22"><span>&amp;</span></div><div class="t t5" data-d="5"><span>a</span></div><div class="t t6" data-d="6"><span>?</span></div></div>
+<div class="hd"><h1>Pick two fonts.<br>We'll tell you if they get along.</h1>
+<p class="sub">Pairwise sets your pair in a real page, checks x-height and contrast, and shows where they clash.</p><a class="dk btn" href="#">Test a pair, free</a></div></section>
+<script>
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&matchMedia('(hover:hover)').matches){const ts=[...document.querySelectorAll('.t')];const base=ts.map(t=>getComputedStyle(t).transform);
+addEventListener('pointermove',e=>{const dx=e.clientX/innerWidth-.5,dy=e.clientY/innerHeight-.5;ts.forEach((t,i)=>{const d=+t.dataset.d;t.style.transform=base[i]+' translate('+(-dx*d)+'px,'+(-dy*d)+'px)'})})}</script>
+</body></html>

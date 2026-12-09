@@ -1,0 +1,41 @@
+# Publishes the landing page to GitHub Pages on every push to main.
+# It also builds iloveui.zip from SKILL.md, so the download is always the latest skill.
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the site folder and the skill zip
+        run: |
+          mkdir -p _site/iloveui-pack/iloveui
+          cp -r index.html favicon.png SKILL.md examples img .nojekyll _site/
+          cp SKILL.md _site/iloveui-pack/iloveui/SKILL.md
+          (cd _site/iloveui-pack && zip -r ../iloveui.zip iloveui)
+          rm -rf _site/iloveui-pack
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

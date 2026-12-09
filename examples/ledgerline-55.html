@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ledgerline · Invoices for freelance designers</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0B0C;--cob:#1E2BFF;--line:#E4E4E4;--mut:#8A8A8A;--glass:#CFD3D8;--red:#E8352B}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:#fff;color:var(--ink);font-family:"Inter Tight",sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.g{padding:0 3.5vw}
+nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:22px 3.5vw;border-bottom:1px solid var(--line);font-size:13px}
+nav .a{display:flex;gap:22px;color:#555}nav .a a{padding:14px 0}nav .a a:hover{color:var(--cob)}nav .w{font-weight:600;font-size:19px;letter-spacing:-.03em;padding:12px 0}
+nav .z{justify-self:end;display:flex;gap:18px;align-items:center;color:#555}nav .z a:not(.pill){padding:14px 0}
+.pill{display:inline-flex;align-items:center;min-height:44px;background:var(--ink);color:#fff;border-radius:999px;padding:0 20px;font-size:14px;font-weight:500}.pill:hover{background:var(--cob)}
+.r1{display:grid;grid-template-columns:65% 1fr;border-bottom:1px solid var(--line);margin:0 3.5vw}
+h1{font-weight:300;font-size:clamp(44px,min(6vw,11vh),96px);letter-spacing:-.065em;line-height:.92;padding:5vh 24px 5vh 0;border-right:1px solid var(--line)}
+.cap{padding:5vh 0 5vh 32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;font-size:17px;line-height:1.45;color:#333}
+.cap .pill{align-self:flex-start}
+.r2{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;margin:0 3.5vw;border-bottom:1px solid var(--line);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em}
+.r2 .f{display:flex;gap:8px}.r2 .f span{border:1px solid var(--line);border-radius:999px;padding:7px 13px}.r2 .f span:first-child{background:var(--ink);color:#fff;border-color:var(--ink)}.r2 em{font-style:normal;color:#A0A0A0}
+.r2 a{padding:15px 0;display:inline-block}.r2 a:hover{color:var(--cob)}
+.r3{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;padding:14px 3.5vw 3.5vw;min-height:46vh}
+.t{border-radius:8px;position:relative;overflow:hidden;min-height:340px}
+.glass{background:radial-gradient(55% 80% at 25% 35%,#1E2BFF 0,transparent 62%),radial-gradient(45% 70% at 80% 75%,#9fb2ff 0,transparent 60%),var(--glass)}
+.glass:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.38) 0 2px,rgba(255,255,255,0) 9px,rgba(0,0,0,.07) 15px,rgba(255,255,255,.22) 17px)}
+.inv{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-2deg);width:min(360px,72%);background:#fff;border-radius:4px;padding:22px;box-shadow:0 30px 60px -20px rgba(20,30,120,.45)}
+.bare .inv{display:none}
+.inv .h{display:flex;justify-content:space-between;font-weight:700;text-transform:uppercase;font-size:17px}.inv .row{display:flex;justify-content:space-between;font-size:14px;padding:9px 0;border-bottom:1px solid #EEE}
+.inv .tot{font-size:36px;font-weight:600;letter-spacing:-.05em;margin-top:12px}.inv .st{display:inline-block;margin-top:6px;background:var(--red);color:#fff;font-size:11.5px;font-weight:700;padding:4px 8px;border-radius:2px;letter-spacing:.04em}
+.bars{display:flex;align-items:flex-end;gap:5px;height:44px;margin-top:14px}.bars i{flex:1;background:var(--ink)}.bars i.h{background:var(--red)}
+.t small{position:absolute;left:18px;bottom:16px;color:#fff;font-size:13px;font-weight:500}
+.blk{background:var(--ink);color:#fff;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.blk .num{font-size:clamp(56px,7vw,110px);font-weight:300;letter-spacing:-.07em;color:var(--cob);line-height:.9}
+.blk p{font-size:clamp(22px,2vw,30px);font-weight:300;letter-spacing:-.035em;line-height:1.1;max-width:16ch}
+.blk a{font-size:14px;align-self:flex-start;border-bottom:1px solid #fff;padding:14px 0 10px;display:inline-block}.blk a:hover{color:#9fb2ff;border-color:#9fb2ff}
+section{margin:0 3.5vw;padding-top:100px;scroll-margin-top:10px}
+.lab{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+h2{font-weight:300;font-size:clamp(36px,4.6vw,72px);letter-spacing:-.06em;line-height:.95;margin:14px 0 40px;max-width:16ch}
+.feat{border-top:1px solid var(--ink)}.fr{display:grid;grid-template-columns:90px 1fr 1fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.fr .n{font-size:13px;color:var(--mut)}.fr h3{font-size:clamp(24px,2.4vw,34px);font-weight:400;letter-spacing:-.04em}.fr p{color:#444;font-size:17px;line-height:1.45;max-width:44ch}
+.price{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink)}.pc{padding:30px 30px 34px 0}.pc+.pc{border-left:1px solid var(--line);padding-left:30px}
+.pc .amt{font-size:clamp(60px,6vw,92px);font-weight:300;letter-spacing:-.07em;margin:10px 0}.pc ul{list-style:none;margin:16px 0 26px;font-size:17px;line-height:2}.pc li:before{content:"↗ ";color:var(--cob)}
+.q{margin:0 3.5vw;padding:100px 0}.q blockquote{font-size:clamp(28px,3.4vw,50px);font-weight:300;letter-spacing:-.05em;line-height:1.05;max-width:22ch}.q p{margin-top:16px;color:var(--mut)}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:0 3.5vw;padding:24px 0 36px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}footer a{min-height:44px;display:inline-flex;align-items:center}
+:focus-visible{outline:2px solid var(--cob);outline-offset:3px}
+@media(max-width:900px){nav{grid-template-columns:1fr auto}nav .a{display:none}nav .z a:not(.pill){display:none}.r1{grid-template-columns:1fr}h1{border-right:0;border-bottom:1px solid var(--line);padding-right:0}.cap{padding-left:0}.r2 .f,.r2 a{display:none}.r3{grid-template-columns:1fr}.fr{grid-template-columns:1fr;gap:8px}.price{grid-template-columns:1fr}.pc+.pc{border-left:0;border-top:1px solid var(--line);padding-left:0}}
+</style></head><body>
+<script>if(location.search.includes('bare'))document.body.classList.add('bare')</script>
+<nav><div class="a"><a href="#how">01. How it works</a><a href="#pricing">02. Pricing</a></div><a class="w" href="#top">Ledgerline</a><div class="z"><a href="#pricing">Sign in</a><a class="pill" href="#pricing">Start free</a></div></nav>
+<header id="top">
+ <div class="r1"><h1>Send the invoice.<br>We'll ask for the money.</h1><div class="cap"><p>GST-ready invoices with a UPI link on every one, for freelance designers in India. Free for your first five a month.</p><a class="pill" href="#pricing">Start free</a></div></div>
+ <div class="r2"><div class="f"><span>All</span><span>GST</span><span>UPI</span><span>Reminders</span></div><span>Invoices for designers <em>in</em> India</span><a href="#how">How it works ↗</a></div>
+ <div class="r3"><div class="t glass"><div class="inv" aria-label="Sample invoice 0142, ₹48,000, paid via UPI"><div class="h">Invoice 0142 <span>↗</span></div><div class="row"><span>Logo system</span><span>₹40,678</span></div><div class="row"><span>CGST + SGST 18%</span><span>₹7,322</span></div><div class="tot">₹48,000</div><span class="st">PAID VIA UPI</span><div class="bars" aria-hidden="true"><i style="height:30%"></i><i style="height:55%"></i><i style="height:22%"></i><i style="height:40%"></i><i class="h" style="height:95%"></i><i style="height:12%"></i><i style="height:8%"></i></div></div><small>Invoice 0142 · paid on day 3</small></div>
+ <div class="t blk"><span class="num">₹48,000</span><p>Paid on day 3. Nobody wrote an awkward email.</p><a href="#pricing">Start free ↗</a></div></div>
+</header>
+<section id="how"><span class="lab">01. How it works</span><h2>Three steps, then you're paid.</h2>
+<div class="feat"><div class="fr"><span class="n">01</span><h3>Fill one form</h3><p>Client, work, amount. GSTIN, HSN code and the tax split are filled in for you.</p></div><div class="fr"><span class="n">02</span><h3>Send it with a UPI link</h3><p>Your client pays from any UPI app, and the invoice marks itself paid.</p></div><div class="fr"><span class="n">03</span><h3>Let it chase for you</h3><p>Polite reminders go out in your name on the days you choose, until it's paid.</p></div></div></section>
+<section id="pricing"><span class="lab">02. Pricing</span><h2>Free for your first clients.</h2>
+<div class="price"><div class="pc"><span class="lab">Free</span><div class="amt">₹0</div><span>For your first clients</span><ul><li>5 invoices a month</li><li>UPI payment links</li><li>Reminders on day 7</li></ul><a class="pill" href="#top">Start free</a></div>
+<div class="pc"><span class="lab">Pro</span><div class="amt">₹399</div><span>per month</span><ul><li>Unlimited invoices</li><li>Your own reminder schedule</li><li>GST reports for your CA</li></ul><a class="pill" href="#top">Try Pro free for 14 days</a></div></div></section>
+<div class="q"><p class="lab" style="margin:0 0 16px">Placeholder testimonial</p><blockquote>"I stopped writing follow-up emails. Ledgerline sends them, and they sound like me."</blockquote><p>Name Surname, illustrator, City</p></div>
+<footer><span>© Ledgerline</span><a href="#top">Back to top ↑</a><span>hello@yourbrand.com</span></footer>
+</body></html>

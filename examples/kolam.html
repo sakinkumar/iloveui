@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kolam Type · example #65</title>
+<!-- iloveui example · style #65 Grain Spotlight Mixed Type · no photography: the type is the image -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Cormorant:ital,wght@0,300;1,300&family=Noto+Serif+Tamil:wght@200;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0E0E0F;--tx:#F2F2F2;--mu:#8C8C90;--ac:#FF4F5E;--ln:rgba(242,242,242,.12)}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Archivo,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.hero{min-height:100vh;position:relative;display:flex;flex-direction:column;padding:0 4vw;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 50% 0,#2A2A2C 0,rgba(42,42,44,.35) 45%,transparent 75%);pointer-events:none}
+.grain{position:absolute;inset:0;opacity:.14;mix-blend-mode:overlay;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+nav{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding-top:40px;font-size:13px;color:var(--mu)}
+nav .l,nav .r{display:flex;gap:26px}nav .r{justify-self:end}
+nav a{min-height:44px;display:inline-flex;align-items:center}nav a:hover{color:var(--tx)}
+nav .w{font-stretch:125%;font-weight:700;font-size:17px;letter-spacing:.02em;color:var(--tx)}
+.hd{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:6vh 0 4vh}
+h1{text-transform:uppercase;line-height:.9;font-size:clamp(44px,min(8.6vw,15vh),132px);letter-spacing:-.02em}
+h1 span{display:block}
+.l1{font-stretch:100%;font-weight:500}
+.l2{font-stretch:125%;font-weight:800}
+.l3w{display:flex;justify-content:center;align-items:flex-end;gap:2.4vw}
+.l3{font-family:Cormorant,serif;font-weight:300;font-style:italic;text-transform:none;letter-spacing:-.03em;font-size:1.08em;line-height:.95}
+.l3w p{font-family:Archivo,sans-serif;font-size:12px;line-height:1.45;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);text-align:left;max-width:22ch;padding-bottom:.6em}
+.badge{position:relative;margin-top:5vh;width:120px;height:120px;display:grid;place-items:center}
+.badge svg{position:absolute;inset:0;animation:spin 16s linear infinite}
+.badge i{font-style:normal;font-size:22px;color:var(--ac)}
+@keyframes spin{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){.badge svg{animation:none}}
+.ft{position:relative;display:flex;justify-content:space-between;align-items:center;padding:0 0 28px;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--mu)}
+.ft a{min-height:44px;display:inline-flex;align-items:center;color:var(--tx)}
+.ft a:after{content:"→";margin-left:10px;color:var(--ac)}
+.fam{padding:12vh 4vw;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border-radius:22px;overflow:hidden;position:relative;aspect-ratio:4/5;background:radial-gradient(80% 70% at 50% 20%,#2A2A2C,#141415);display:grid;place-items:center}
+.card b{font-family:"Noto Serif Tamil",serif;font-weight:700;font-size:min(22vw,260px);line-height:1;color:var(--tx)}
+.card.t b{font-weight:200}.card.a b{font-family:Cormorant,serif;font-weight:300;font-style:italic;color:var(--ac)}
+.card span{position:absolute;left:14px;right:14px;bottom:14px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.08);backdrop-filter:blur(14px);border:1px solid var(--ln);display:flex;justify-content:space-between;font-size:13px}
+.card span em{font-style:normal;color:var(--mu)}
+@media (max-width:820px){nav .l a:not(:first-child),nav .r a:not(:last-child){display:none}.l3w{flex-direction:column;align-items:center}.l3w p{text-align:center}.fam{grid-template-columns:1fr}}
+</style></head><body>
+<section class="hero">
+<div class="grain"></div>
+<nav><div class="l"><a href="#families">Typefaces</a><a href="#families">In use</a><a href="#families">Licences</a></div><span class="w">KOLAM</span><div class="r"><a href="#families">Trials</a><a href="#families">Cart (0)</a></div></nav>
+<div class="hd">
+<h1><span class="l1">Tamil and Latin</span><span class="l2">One hand</span><span class="l3w"><span class="l3">one rhythm.</span><p>A small type foundry in Chennai. Eleven families where அ and A share a stroke.</p></span></h1>
+<a class="badge" href="#families" aria-label="Scroll to the families"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text fill="#F2F2F2" font-size="9.5" font-family="Archivo" textLength="284" lengthAdjust="spacing"><textPath href="#c">SCROLL TO EXPLORE · SCROLL TO EXPLORE ·</textPath></text></svg><i>↓</i></a>
+</div>
+<div class="ft"><span>Est. Chennai</span><a href="#families">Download free trials</a></div>
+</section>
+<section class="fam" id="families" aria-label="Families">
+<div class="card"><b>அ</b><span>Pallavi Display <em>9 weights</em></span></div>
+<div class="card t"><b>க</b><span>Pallavi Text <em>6 weights</em></span></div>
+<div class="card a"><b>A</b><span>Pallavi Latin <em>Italic</em></span></div>
+</section>
+</body></html>

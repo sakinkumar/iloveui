@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Parcelpost API · example #51</title>
+<!-- iloveui example · style #51 Blue Bloom Terminal -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}a{color:inherit;text-decoration:none}body{overflow-x:hidden;-webkit-font-smoothing:antialiased}.btn,nav a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+
+body{background:#000;color:#F5F7FF;font-family:"Inter Tight",sans-serif}
+.hero{position:relative;min-height:100vh;overflow:hidden;background:radial-gradient(50% 55% at 0 100%,#2F6BFF 0,rgba(47,107,255,.25) 50%,transparent 80%),radial-gradient(50% 55% at 100% 100%,#7FA8FF 0,rgba(47,107,255,.3) 45%,transparent 80%),#000}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 4vw;font-size:14px}
+nav .l,nav .r{display:flex;gap:24px;align-items:center}nav .l a{color:#B4BCD4}nav a:hover{color:#fff}
+.logo{font-weight:600;font-size:17px;color:#fff!important}
+.pw{background:#fff;color:#000;padding:0 16px;border-radius:99px}.pd{background:#16181F;padding:0 16px;border-radius:99px}
+.hd{text-align:center;padding:9vh 5vw 0}
+.nb{display:inline-flex;gap:8px;align-items:center;font-size:13px;border:1px solid rgba(255,255,255,.16);border-radius:99px;padding:5px 12px 5px 5px;margin-bottom:26px;color:#C9D2EE}.nb b{background:#2F6BFF;color:#fff;border-radius:99px;padding:2px 9px;font-weight:500}
+h1{font-weight:400;font-size:clamp(40px,6vw,88px);letter-spacing:-.04em;line-height:1}
+.sub{margin:20px auto 0;max-width:46ch;color:#AEB7D2;font-size:18px;line-height:1.5}
+.ctas{display:flex;gap:10px;justify-content:center;margin-top:28px}.btn{padding:0 22px;border-radius:99px;font-weight:500}.b1{background:#fff;color:#000}.b2{background:#2F6BFF}
+.term{position:relative;margin:8vh auto 0;width:min(820px,90vw);background:#111216;border:1px solid rgba(255,255,255,.08);border-radius:16px 16px 0 0;box-shadow:0 -20px 80px rgba(47,107,255,.35);font:15px/1.75 "JetBrains Mono",monospace;overflow:hidden}
+.bar{display:flex;gap:7px;padding:14px 16px;border-bottom:1px solid rgba(255,255,255,.06);color:#6B7391;font-size:12px}.bar i{width:11px;height:11px;border-radius:50%;background:#2A2C35}.bar span{margin-left:12px}
+pre{padding:18px 22px 40px;overflow-x:auto;color:#D8DCEA}pre u{text-decoration:none;color:#4A5068;display:inline-block;width:2.2em}
+.k{color:#E77BCB}.s{color:#7BE0A6}.n{color:#E8C26B}
+@media (max-width:760px){nav .l a:not(.logo),.pd{display:none}pre{font-size:12px}}</style></head><body>
+<section class="hero">
+<nav><div class="l"><span class="logo">Parcelpost</span><a href="#">Docs</a><a href="#">Carriers</a><a href="#">Pricing</a></div><div class="r"><a href="#">Sign in</a><a class="pw" href="#">Talk to us</a><a class="pd" href="#">Get a key</a></div></nav>
+<div class="hd"><span class="nb"><b>New</b>Same-day rates for 14 cities</span>
+<h1>Ship a label with one call.</h1>
+<p class="sub">One API for 40 carriers. Send an address and a box size, get back the cheapest label that arrives on time.</p>
+<div class="ctas"><a class="btn b1" href="#">Get a test key</a><a class="btn b2" href="#">Read the docs</a></div></div>
+<div class="term"><div class="bar"><i></i><i></i><i></i><span>create-label.js</span></div>
+<pre><u>1</u><span class="k">const</span> label = <span class="k">await</span> parcel.labels.create({
+<u>2</u>  to: <span class="s">"14 Rue Oberkampf, Paris"</span>,
+<u>3</u>  box: { cm: [<span class="n">30</span>, <span class="n">20</span>, <span class="n">12</span>], kg: <span class="n">1.4</span> },
+<u>4</u>  arrive_by: <span class="s">"thursday"</span>
+<u>5</u>});
+<u>6</u><span class="k">// label.carrier  → "colissimo"   label.price → 6.20</span></pre></div></section>
+
+</body></html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nightfield · example #49</title>
+<!-- iloveui example · style #49 Pixel Arrow Glow -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}a{color:inherit;text-decoration:none}body{overflow-x:hidden;-webkit-font-smoothing:antialiased}.btn,nav a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+
+body{background:#050B1A;color:#EAF2FF;font-family:"Inter Tight",sans-serif}
+.hero{position:relative;min-height:100vh;overflow:hidden;display:flex;flex-direction:column;background:radial-gradient(120% 60% at 50% 112%,#E6F2FF 0,#6FA8FF 22%,rgba(47,107,255,.35) 42%,transparent 62%),#050B1A}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:22px 4vw;font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+nav .lk{display:flex;gap:30px;color:#9FB6DC}nav .lk a:hover{color:#fff}
+.logo{display:flex;align-items:center;gap:10px;letter-spacing:.08em}.logo i{width:14px;height:14px;background:#6FA8FF;box-shadow:0 0 14px #6FA8FF}
+.hd{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 5vw 22vh}
+.badge{font:500 12px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(159,182,220,.3);padding:8px 12px;margin-bottom:30px;color:#CFE0FF}.badge b{color:#6FA8FF}
+h1{font-weight:400;font-size:clamp(40px,5.6vw,84px);line-height:1.02;letter-spacing:-.035em}
+h1 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.sub{margin-top:22px;max-width:46ch;color:#AFC3E6;font-size:17px;line-height:1.5}
+.ctas{display:flex;gap:10px;margin-top:32px}.btn{padding:0 20px;font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+.w{background:#fff;color:#050B1A}.k{background:#111;color:#fff;border:1px solid #2C5AA8}
+.btn:hover{transform:translateY(-2px)}.btn{transition:transform .2s}
+@media (max-width:760px){nav .lk{display:none}}</style></head><body>
+<section class="hero"><canvas id="c" aria-hidden="true"></canvas>
+<nav><span class="logo"><i></i>Nightfield</span><div class="lk"><a href="#">Docs</a><a href="#">Pricing</a><a href="#">Changelog</a></div><a href="#">Sign in</a></nav>
+<div class="hd"><span class="badge"><b>■</b> New: flaky test radar</span>
+<h1>Find the failing test<br>before <em>the coffee</em> cools.</h1>
+<p class="sub">Nightfield reads every CI log your team produces and points at the one line that broke the build.</p>
+<div class="ctas"><a class="btn w" href="#">Connect a repo</a><a class="btn k" href="#">Read the docs</a></div></div></section>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');let W,H,t=0;
+function rs(){W=c.width=innerWidth*devicePixelRatio;H=c.height=c.offsetHeight*devicePixelRatio}rs();addEventListener('resize',rs);
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function d(){x.clearRect(0,0,W,H);const s=22*devicePixelRatio;x.font=(11*devicePixelRatio)+'px JetBrains Mono';
+for(let j=0;j<H/s;j++)for(let i=0;i<W/s;i++){const y=j*s,f=y/H;if(f>.72)continue;const n=Math.sin(i*.7+j*1.3+t*.02)*.5+.5;
+const a=(1-Math.abs(f-.55)*2.2)*n;if(a<.08)continue;x.fillStyle='rgba(111,168,255,'+(a*.55).toFixed(2)+')';x.fillText(n>.8?'›':n>.5?'·':'▸',i*s,y)}
+if(!rm){t++;requestAnimationFrame(d)}}d();</script>
+</body></html>

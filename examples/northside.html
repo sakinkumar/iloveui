@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Northside Studio · example #12</title>
+<!-- iloveui example · style #12 Split Agency Showcase -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}a{color:inherit;text-decoration:none}body{overflow-x:hidden;-webkit-font-smoothing:antialiased}.btn,nav a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+
+body{background:#0E1014;color:#fff;font-family:"Inter Tight",sans-serif}
+.wrap{min-height:100vh;display:grid;grid-template-columns:1fr 2fr}
+.lc{border-right:1px solid rgba(255,255,255,.12);padding:22px;display:flex;flex-direction:column;gap:14px}
+.lc .va{display:flex;justify-content:space-between;font-size:13px;color:#9AA3AE;align-items:center}.lc .va a{min-height:44px;display:inline-flex;align-items:center;color:#fff}
+.cs{flex:1;border-radius:18px;display:grid;grid-template-columns:1.1fr 1fr;gap:16px;padding:14px;align-items:center;min-height:170px;transition:transform .3s}
+.cs:hover{transform:translateX(6px)}
+.cs img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-radius:10px;display:block}
+.cs p{font-size:15px;line-height:1.35}.cs small{display:block;margin-top:10px;font-weight:700;letter-spacing:.06em;font-size:12px;text-transform:uppercase;opacity:.8}
+.a{background:#DCEAF6;color:#0E1014}.b{background:#5D6C78}.c{background:#2A2E36}
+.rc{display:flex;flex-direction:column;padding:22px 3vw 32px}
+nav{display:flex;justify-content:space-between;align-items:center;font-size:14px}nav .lk{display:flex;gap:28px;color:#9AA3AE}nav a:hover{color:#fff}
+.logo{font-weight:800;letter-spacing:.04em}.pill{border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:0 18px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.tag{background:#1B1F26;border-radius:99px;padding:8px 14px;font-size:13px;color:#C9D0D8;margin-bottom:26px}.tag:before{content:"●";color:#DCEAF6;margin-right:8px}
+h1{font-weight:800;text-transform:uppercase;font-size:clamp(38px,5.4vw,100px);line-height:.95;letter-spacing:-.04em}
+.in{margin-top:34px;display:flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:6px 6px 6px 22px;width:min(420px,90%)}
+.in input{flex:1;background:none;border:0;color:#fff;font:inherit;font-size:15px;min-height:44px;outline:none}.in input::placeholder{color:#9AA3AE}
+.in button{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#0E1014;font-size:18px;cursor:pointer}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}.rc{order:-1;min-height:90vh}.lc{border-right:0;border-top:1px solid rgba(255,255,255,.12)}nav .lk{display:none}}</style></head><body>
+<div class="wrap"><aside class="lc" aria-label="Selected work"><div class="va"><span>Selected work · 2026</span><a href="#">View all ↗</a></div>
+<a class="cs a" href="#"><img src="../img/t-ledgerline.webp" alt="Ledgerline dashboard landing page"><div><p>Made a bookkeeping app feel calm on the first screen.</p><small>Ledgerline</small></div></a>
+<a class="cs b" href="#"><img src="../img/t-fieldnotes.webp" alt="Fieldnotes journal landing page"><div><p>Turned a field journal into a grid people want to scroll.</p><small>Fieldnotes</small></div></a>
+<a class="cs c" href="#"><img src="../img/t-kolam.webp" alt="Kolam type foundry landing page"><div><p>Set Tamil and Latin in one rhythm for a type foundry.</p><small>Kolam</small></div></a></aside>
+<main class="rc"><nav><span class="logo">NORTHSIDE</span><div class="lk"><a href="#">Work</a><a href="#">Studio</a><a href="#">Journal</a></div><a class="pill" href="#">Start a project</a></nav>
+<div class="mid"><span class="tag">Booking work for February</span><h1>We design<br>products people<br>keep open.</h1>
+<form class="in" onsubmit="return false"><label for="em" style="position:absolute;left:-9999px">Your email</label><input id="em" type="email" placeholder="Get in touch"><button aria-label="Send">↗</button></form></div></main></div>
+
+</body></html>
