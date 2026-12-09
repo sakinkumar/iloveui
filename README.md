@@ -3,7 +3,7 @@
 <h1 align="center">iloveui</h1>
 
 <p align="center">A Claude skill for landing pages that don't look generated.<br>
-<a href="https://OWNER.github.io/iloveui/">See the site</a> · <a href="SKILL.md">Read the skill</a></p>
+<a href="https://sakinkumar.github.io/iloveui/">See the site</a> · <a href="SKILL.md">Read the skill</a></p>
 
 ---
 
@@ -24,14 +24,14 @@ You describe your product in one line. iloveui scores 65 hero styles against you
 
 **Claude app**
 
-1. Download [`iloveui.zip`](https://OWNER.github.io/iloveui/iloveui.zip).
+1. Download [`iloveui.zip`](https://sakinkumar.github.io/iloveui/iloveui.zip).
 2. In Claude, open Settings, then Skills, and upload the zip.
 3. Ask: *Use iloveui to build a landing page for my product: a habit tracker for night-shift nurses.*
 
 **Claude Code**
 
 ```bash
-mkdir -p ~/.claude/skills/iloveui && curl -fsSL https://OWNER.github.io/iloveui/SKILL.md -o ~/.claude/skills/iloveui/SKILL.md
+mkdir -p ~/.claude/skills/iloveui && curl -fsSL https://sakinkumar.github.io/iloveui/SKILL.md -o ~/.claude/skills/iloveui/SKILL.md
 ```
 
 ## What's in this repo
