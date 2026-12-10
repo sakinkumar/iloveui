@@ -1,24 +1,54 @@
-<p align="center"><img src="img/logo.webp" width="96" alt="iloveui"></p>
+<p align="center"><img src="img/logo.webp" width="96" alt="iloveui logo"></p>
 
 <h1 align="center">iloveui</h1>
 
-<p align="center">A Claude skill for landing pages that don't look generated.<br>
-<a href="https://sakinkumar.github.io/iloveui/">See the site</a> · <a href="SKILL.md">Read the skill</a></p>
+<p align="center"><b>A free Claude skill for landing pages that don't look AI-generated.</b><br>
+Works in Claude Code and the Claude app. 65 hero styles, three directions, one HTML file checked on 13 screens.</p>
+
+<p align="center">
+<a href="https://sakinkumar.github.io/iloveui/"><b>See the site</b></a> ·
+<a href="#install">Install</a> ·
+<a href="SKILL.md">Read the skill</a> ·
+<a href="#examples">Examples</a>
+</p>
+
+<p align="center">
+<a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-ff2058"></a>
+<img alt="Claude skill" src="https://img.shields.io/badge/Claude-skill-1d1d1f">
+<img alt="Works in Claude Code" src="https://img.shields.io/badge/Claude%20Code-ready-1d1d1f">
+<img alt="65 hero styles" src="https://img.shields.io/badge/hero%20styles-65-1d1d1f">
+</p>
 
 ---
 
-You describe your product in one line. iloveui scores 65 hero styles against your brand, offers three clearly different directions, builds the one you pick, then checks it on 13 screen sizes before handing you a single HTML file.
+Ask an AI for a landing page and you usually get the same one: a purple gradient, a centred headline, three feature cards, emoji icons and words like "seamless". **iloveui** is a Claude skill that stops that. You describe your product in one line. It scores your brief against 65 real hero styles, offers three clearly different design directions, builds the one you pick, writes plain copy, then checks the page on 13 screen sizes before handing you a single HTML file.
 
-![Nine of the fifteen example pages made with iloveui](img/readme-cover.webp)
+![Nine of the fifteen example landing pages made with the iloveui Claude skill](img/readme-cover.webp)
 
-## What it holds itself to
+## What it fixes
 
-- **65 hero styles**, each with layout, palette, type, light and one signature move.
-- **Three directions per brief**, so you choose instead of accepting the first idea.
-- **Images are never drawn in code.** Photos come from an image generator or free stock, labelled as stand-ins.
-- **A copy lint** that blocks 24 overused words and em dashes.
-- **Every tap target at least 44px**, checked on 13 screens from 1920 down to 320.
-- **One HTML file** with inline CSS. No framework, no build step.
+| The problem with AI landing pages | What iloveui does |
+| --- | --- |
+| Every AI landing page looks the same | Picks from 65 different hero styles, so yours looks designed |
+| Colours are picked by industry, so you look like your competitors | Scores mood, story, type and imagery first. Industry counts least |
+| You get one design and no choice | You get three clearly different directions and pick one |
+| The copy sounds robotic ("unlock", "seamless", "revolutionize") | Blocks 24 overused words and em dashes, writes in plain language |
+| The page breaks on phones | Checks 13 screen sizes, from 1920 to 320, and fixes what breaks |
+| Buttons are too small to tap | Every button and link is at least 44px |
+| People and products are drawn badly in code | Never draws images. Uses an image generator or free stock, labelled as stand-ins |
+| Fake reviews, awards and phone numbers | Never invents content. Leaves labelled slots for you to fill |
+| A redesign rewrites your words and ignores your brand | Keeps your copy word for word and maps the style to your brand colours |
+| A complicated project you can't open | One HTML file with inline CSS. No framework, no build step |
+| Every new page looks like the last one | Keeps a style history, so your next page won't repeat your last three |
+
+## How it works
+
+1. **Brief.** Describe your product in a line, or share your current site to redesign.
+2. **Taste first.** iloveui scores all 65 hero styles on mood, story, type and imagery. Your industry is the weakest signal.
+3. **Three directions.** You see three options that are clearly different, one from outside your category, and pick one. Or blend two.
+4. **Build.** It builds the page with real UI, plain copy and your brand colours.
+5. **Check.** It tests 13 screen sizes for overflow, overlaps, tap targets and text size, fixes what fails and checks again.
+6. **Deliver.** You get one HTML file to open, host or hand to a developer.
 
 ## Install
 
@@ -34,15 +64,58 @@ You describe your product in one line. iloveui scores 65 hero styles against you
 mkdir -p ~/.claude/skills/iloveui && curl -fsSL https://sakinkumar.github.io/iloveui/SKILL.md -o ~/.claude/skills/iloveui/SKILL.md
 ```
 
+Then ask Claude Code for a landing page. The skill loads on its own when the task needs it.
+
+## Examples
+
+Fifteen landing pages made with iloveui, each in a different style. Open them on the [site](https://sakinkumar.github.io/iloveui/#made).
+
+| Page | What it is | Style |
+| --- | --- | --- |
+| Ledgerline | Invoices for designers | #55 Editorial Ribbed Glass Grid |
+| Kolam | A type foundry in Chennai | #65 Grain Spotlight Mixed Type |
+| Field Notes | The monsoon for teachers | #26 Scientific Journal Grid |
+| Nightfield | CI log search | #49 Pixel Arrow Glow |
+| Turnline | Fleet routing | #47 Light Streak Velocity |
+| Stillwater | Sleep ring app | #21 Pastel Glass Dashboard |
+| Kiln | Shop profit analytics | #52 Ember Dashboard Flare |
+| Northside | Design studio | #12 Split Agency Showcase |
+| Switchyard | Support ticket routing | #50 Neural Orb Hub |
+| Pairwise | Font pairing tool | #64 Floating Tile Constellation |
+| Parcelpost | Shipping label API | #51 Blue Bloom Terminal |
+| Twofold | Spend and invest | #53 Dual Glow Pixel Dashboard |
+| Ledgerline, Swiss | The recommended option | #02 Swiss Library Dashboard |
+| Ledgerline, noir | The unexpected option | #63 Numbered Noir Accordion |
+| Ledgerline, wordmark | A big-type option | #58 Wordmark Media Window |
+
+All brands on the example pages are made up for the demos.
+
+## FAQ
+
+**What is a Claude skill?**
+A set of instructions Claude loads when a task needs it. Once iloveui is added, Claude uses it whenever you ask for a landing page or a hero section.
+
+**Do I need to know how to code?**
+No. You describe your product, answer one round of questions and get a finished HTML file.
+
+**Can it redesign my existing website?**
+Yes. Share the link, the HTML or screenshots. It reads your content first, then asks whether to keep your copy word for word.
+
+**Can I use it with React, Next.js, Framer or Webflow?**
+It hands you one HTML file with inline CSS, which is easy to port. Ask Claude to convert it to your stack as a next step.
+
+**Is it free?**
+Yes, under the MIT licence.
+
 ## What's in this repo
 
 | Path | What it is |
 | --- | --- |
 | `SKILL.md` | The skill itself. This is the file to edit. |
-| `index.html` | The landing page. |
-| `examples/` | The 15 example pages shown in the gallery. |
-| `img/` | Screenshots and thumbnails used by the page. |
-| `.github/workflows/pages.yml` | Publishes the site and builds `iloveui.zip` on every push. |
+| `index.html` | The landing page at sakinkumar.github.io/iloveui |
+| `examples/` | The 15 example pages shown in the gallery |
+| `img/` | Screenshots and thumbnails used by the page |
+| `.github/workflows/pages.yml` | Publishes the site and builds `iloveui.zip` on every push |
 
 ## Updating
 
@@ -52,6 +125,8 @@ Edit `SKILL.md` or `index.html` and push to `main`. In about a minute the site i
 
 Designed and built by [Sakin Kumar](https://sakinkumar.com/), a product designer with 12 years across product, motion and graphic design.
 [LinkedIn](https://www.linkedin.com/in/sakinkumar/) · [YouTube](https://www.youtube.com/@iloveui) · [Dribbble](https://dribbble.com/sakinkumar) · [Behance](https://www.behance.net/sakinkumar)
+
+If iloveui helped you, a star on this repo helps other people find it.
 
 ## Licence
 
