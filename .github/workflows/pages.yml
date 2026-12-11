@@ -28,7 +28,7 @@ jobs:
       - name: Build the site folder and the skill zip
         run: |
           mkdir -p _site/iloveui-pack/iloveui
-          cp -r index.html 404.html sitemap.xml google43692e6e98f2fa64.html favicon.png SKILL.md LICENSE examples img _site/
+          cp -r index.html 404.html sitemap.xml google43692e6e98f2fa64.html media favicon.png SKILL.md LICENSE examples img _site/
           cp SKILL.md _site/iloveui-pack/iloveui/SKILL.md
           (cd _site/iloveui-pack && zip -r ../iloveui.zip iloveui)
           rm -rf _site/iloveui-pack

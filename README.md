@@ -7,6 +7,7 @@ Works in Claude Code and the Claude app. 65 hero styles, three directions, one H
 
 <p align="center">
 <a href="https://sakinkumar.github.io/iloveui/"><b>See the site</b></a> ·
+<a href="https://sakinkumar.github.io/iloveui/#watch">Watch the demo</a> ·
 <a href="#install">Install</a> ·
 <a href="SKILL.md">Read the skill</a> ·
 <a href="#examples">Examples</a>
@@ -17,6 +18,11 @@ Works in Claude Code and the Claude app. 65 hero styles, three directions, one H
 <img alt="Claude skill" src="https://img.shields.io/badge/Claude-skill-1d1d1f">
 <img alt="Works in Claude Code" src="https://img.shields.io/badge/Claude%20Code-ready-1d1d1f">
 <img alt="65 hero styles" src="https://img.shields.io/badge/hero%20styles-65-1d1d1f">
+</p>
+
+<p align="center">
+<a href="https://sakinkumar.github.io/iloveui/#watch"><img src="img/readme-video.webp" width="760" alt="Play the 45-second iloveui demo video"></a><br>
+<sub><b>Watch the 45-second demo</b> · <a href="https://sakinkumar.github.io/iloveui/media/iloveui-demo.mp4">or open the MP4</a></sub>
 </p>
 
 ---
