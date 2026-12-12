@@ -10,7 +10,8 @@ Works in Claude Code and the Claude app. 65 hero styles, three directions, one H
 <a href="https://sakinkumar.github.io/iloveui/#watch">Watch the demo</a> ·
 <a href="#install">Install</a> ·
 <a href="SKILL.md">Read the skill</a> ·
-<a href="#examples">Examples</a>
+<a href="#examples">Examples</a> ·
+<a href="#about-the-maker">About</a>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@ Works in Claude Code and the Claude app. 65 hero styles, three directions, one H
 
 <p align="center">
 <a href="https://sakinkumar.github.io/iloveui/#watch"><img src="img/readme-video.webp" width="760" alt="Play the 45-second iloveui demo video"></a><br>
-<sub><b>Watch the 45-second demo</b> · <a href="https://sakinkumar.github.io/iloveui/media/iloveui-demo.mp4">or open the MP4</a></sub>
+<sub><b>Watch the 45-second demo</b> · <a href="https://sakinkumar.github.io/iloveui/media/iloveui-demo.mp4">open the MP4</a> · <a href="https://www.youtube.com/@iloveui">more on YouTube</a></sub>
 </p>
 
 ---
@@ -55,6 +56,19 @@ Ask an AI for a landing page and you usually get the same one: a purple gradient
 4. **Build.** It builds the page with real UI, plain copy and your brand colours.
 5. **Check.** It tests 13 screen sizes for overflow, overlaps, tap targets and text size, fixes what fails and checks again.
 6. **Deliver.** You get one HTML file to open, host or hand to a developer.
+
+### See it work
+
+<table>
+<tr>
+<td width="50%"><img src="img/gif/problem.gif" alt="A typical AI-generated landing page with a purple gradient, buzzwords and emoji icons, with each problem labelled"><br><b>1. The problem.</b> Purple gradient, buzzwords, emoji icons. The page every AI makes.</td>
+<td width="50%"><img src="img/gif/makeover.gif" alt="The iloveui makeover fixing the words, colour, layout, details and screen checks one step at a time"><br><b>2. The makeover.</b> Words, colour, layout, details, then checks on every screen.</td>
+</tr>
+<tr>
+<td width="50%"><img src="img/gif/compare.gif" alt="A slider comparing the generic AI landing page with the iloveui version of the same brief"><br><b>3. Same brief, different page.</b> Left is what you usually get. Right is iloveui.</td>
+<td width="50%"><img src="img/gif/styles.gif" alt="65 hero style thumbnails narrowing down to three directions for one brief"><br><b>4. 65 styles, three directions.</b> Picked on taste. You choose one.</td>
+</tr>
+</table>
 
 ## Install
 
@@ -98,6 +112,12 @@ All brands on the example pages are made up for the demos.
 
 ## FAQ
 
+**Who made iloveui?**
+Sakin Kumar, a product designer with more than 13 years across product, motion and graphic design. He studied 200+ layouts from client work and fine-tuned them into the 65 hero styles the skill uses.
+
+**Do I need design skills to use it?**
+No. If you have a little design sense, or none at all, 5 to 10 minutes is enough to see how it works. The skill makes the design calls and explains each one in plain words.
+
 **What is a Claude skill?**
 A set of instructions Claude loads when a task needs it. Once iloveui is added, Claude uses it whenever you ask for a landing page or a hero section.
 
@@ -127,12 +147,37 @@ Yes, under the MIT licence.
 
 Edit `SKILL.md` or `index.html` and push to `main`. In about a minute the site is live again and `iloveui.zip` is rebuilt from the new `SKILL.md`, so the download is always the latest version.
 
-## Made by
+## About the maker
 
-Designed and built by [Sakin Kumar](https://sakinkumar.com/), a product designer with 12 years across product, motion and graphic design.
-[LinkedIn](https://www.linkedin.com/in/sakinkumar/) · [YouTube](https://www.youtube.com/@iloveui) · [Dribbble](https://dribbble.com/sakinkumar) · [Behance](https://www.behance.net/sakinkumar)
+<img src="img/logo.webp" width="56" align="left" alt="iloveui logo">
 
-If iloveui helped you, a star on this repo helps other people find it.
+**Sakin Kumar** · Product designer, motion and graphic design<br>
+[YouTube](https://www.youtube.com/@iloveui) · [LinkedIn](https://www.linkedin.com/in/sakinkumar/) · [sakinkumar.com](https://sakinkumar.com/) · [Dribbble](https://dribbble.com/sakinkumar) · [Behance](https://www.behance.net/sakinkumar)
+
+<br clear="left">
+
+I'm a product designer with more than 13 years across product, motion and graphic design, working with many different clients. Over and over I saw the same thing: the pages that worked were never the loudest ones.
+
+A good landing page isn't about making everything animate. It comes from a layout that fits the product, and from seeing the page the way a visitor does. So I studied more than 200 layouts and compositions from my own work, kept the ones that held up, and fine-tuned them into 65 hero styles.
+
+Then I wrote it all down as a Claude skill. If you have a little design sense, or none at all, spend 5 to 10 minutes with it and you'll know how it works. After that you can make landing pages and templates that look designed, because they were.
+
+### How the skill was built
+
+| Step | Number | What it means |
+|---|---|---|
+| Studied | **200+** | Layouts and compositions from 13 years of client work |
+| Kept and fine-tuned | **65** | Hero styles, each with layout, palette, type, light and one signature move |
+| Shown per brief | **3** | Directions picked on taste, one from outside your category |
+| Shipped | **1** | HTML file, checked on 13 screen sizes |
+
+**What guided it**
+
+- **Curated, not decorated.** Motion only where it helps. Every layout earned its place on real work.
+- **Seen from the visitor's side.** Each style starts with what people see first, read next and tap last.
+- **Made for non-designers too.** 5 to 10 minutes to learn. No design words needed.
+
+If iloveui helped you, a star on this repo helps other people find it. New videos go up on [YouTube](https://www.youtube.com/@iloveui).
 
 ## Licence
 
