@@ -22,8 +22,8 @@ Works in Claude Code and the Claude app. 65 hero styles, three directions, one H
 </p>
 
 <p align="center">
-<a href="https://sakinkumar.github.io/iloveui/#watch"><img src="img/readme-video.webp" width="760" alt="Play the 45-second iloveui demo video"></a><br>
-<sub><b>Watch the 45-second demo</b> · <a href="https://sakinkumar.github.io/iloveui/media/iloveui-demo.mp4">open the MP4</a> · <a href="https://www.youtube.com/@iloveui">more on YouTube</a></sub>
+<a href="https://sakinkumar.github.io/iloveui/#watch"><img src="img/readme-video.webp" width="760" alt="Play the 44-second iloveui demo video"></a><br>
+<sub><b>Watch the 44-second demo</b> · <a href="https://sakinkumar.github.io/iloveui/media/iloveui-demo.mp4">open the MP4</a> · <a href="https://www.youtube.com/@iloveui">more on YouTube</a></sub>
 </p>
 
 ---
