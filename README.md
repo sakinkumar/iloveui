@@ -61,12 +61,12 @@ Ask an AI for a landing page and you usually get the same one: a purple gradient
 
 <table>
 <tr>
-<td width="50%"><img src="img/gif/problem.gif" alt="A typical AI-generated landing page with a purple gradient, buzzwords and emoji icons, with each problem labelled"><br><b>1. The problem.</b> Purple gradient, buzzwords, emoji icons. The page every AI makes.</td>
-<td width="50%"><img src="img/gif/makeover.gif" alt="The iloveui makeover fixing the words, colour, layout, details and screen checks one step at a time"><br><b>2. The makeover.</b> Words, colour, layout, details, then checks on every screen.</td>
+<td width="50%"><img src="img/gif/brief.gif" alt="Typing a one-line brief for an invoicing app and getting the same purple AI landing page every time"><br><b>1. The problem.</b> Ask any AI for a landing page and you get the default: the same purple page.</td>
+<td width="50%"><img src="img/gif/directions.gif" alt="One brief turned into three different directions, then hero styles counting up to 65"><br><b>2. Three directions from 65 styles.</b> One brief, three clearly different pages. You pick one.</td>
 </tr>
 <tr>
-<td width="50%"><img src="img/gif/compare.gif" alt="A slider comparing the generic AI landing page with the iloveui version of the same brief"><br><b>3. Same brief, different page.</b> Left is what you usually get. Right is iloveui.</td>
-<td width="50%"><img src="img/gif/styles.gif" alt="65 hero style thumbnails narrowing down to three directions for one brief"><br><b>4. 65 styles, three directions.</b> Picked on taste. You choose one.</td>
+<td width="50%"><img src="img/gif/brand.gif" alt="iloveui keeping your exact words, replacing fake reviews with a placeholder and applying your brand colours"><br><b>3. Your words, your colours.</b> No fake reviews or awards. Your brand colours in the right roles.</td>
+<td width="50%"><img src="img/gif/screens.gif" alt="The page being checked on 13 screen sizes from 1920 pixels down to 320"><br><b>4. Checked on 13 screens.</b> From a 1920 monitor down to a 320 phone, fixed until it passes.</td>
 </tr>
 </table>
 
